@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Expressif.Sql/Expressif.Sql.csproj" />
+  <Project Path="Expressif.Sql.Testing/Expressif.Sql.Testing.csproj" />
+</Solution>

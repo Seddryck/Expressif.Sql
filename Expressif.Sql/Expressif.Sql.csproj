@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>true</IsPackable>
+    <PackageId>Expressif.Sql</PackageId>
+    <Description>Translate analyzed Expressif predicates into provider-independent DubUrl.QueryModel expressions and parameter bindings.</Description>
+    <PackageTags>expressif;sql;querymodel;predicates</PackageTags>
+    <Authors>Cédric L. Charlier</Authors>
+    <Company>nbiguity</Company>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/Seddryck/Expressif.Sql</RepositoryUrl>
+    <PackageProjectUrl>$(RepositoryUrl)</PackageProjectUrl>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon/expressif-icon-128.png</PackageIcon>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Expressif.Core" Version="$(ExpressifVersion)" />
+    <PackageReference Include="DubUrl.QueryModel" Version="0.1.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="/" />
+    <None Include="../icon/expressif-icon-128.png" Pack="true" PackagePath="icon/" />
+  </ItemGroup>
+</Project>
