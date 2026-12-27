@@ -52,8 +52,8 @@
       },
       "DubUrl.QueryModel": {
         "type": "Transitive",
-        "resolved": "0.1.0",
-        "contentHash": "T37h0z6b3L9m/jiv1mdco+y+eOCJcUhzIQTEUW/UEpYqaERR4Dg0YQxFyRgWZ5IKkW3wfbG5K16otVCezXCLQg=="
+        "resolved": "0.2.0",
+        "contentHash": "u2D0bVJx7ovcj14Qhat2Laf7Z7k7gTHHVoCH0iaeiLDM82eSBmLpcrXB5BsMmof5pLIhCr1KZOJ7RLqF8cTU3w=="
       },
       "Expressif.Core": {
         "type": "Transitive",
@@ -148,7 +148,7 @@
       "expressif.sql": {
         "type": "Project",
         "dependencies": {
-          "DubUrl.QueryModel": "[0.1.0, )",
+          "DubUrl.QueryModel": "[0.2.0, )",
           "Expressif.Core": "[3.1.1, )"
         }
       }
@@ -204,8 +204,8 @@
       },
       "DubUrl.QueryModel": {
         "type": "Transitive",
-        "resolved": "0.1.0",
-        "contentHash": "T37h0z6b3L9m/jiv1mdco+y+eOCJcUhzIQTEUW/UEpYqaERR4Dg0YQxFyRgWZ5IKkW3wfbG5K16otVCezXCLQg=="
+        "resolved": "0.2.0",
+        "contentHash": "u2D0bVJx7ovcj14Qhat2Laf7Z7k7gTHHVoCH0iaeiLDM82eSBmLpcrXB5BsMmof5pLIhCr1KZOJ7RLqF8cTU3w=="
       },
       "Expressif.Core": {
         "type": "Transitive",
@@ -300,7 +300,7 @@
       "expressif.sql": {
         "type": "Project",
         "dependencies": {
-          "DubUrl.QueryModel": "[0.1.0, )",
+          "DubUrl.QueryModel": "[0.2.0, )",
           "Expressif.Core": "[3.1.1, )"
         }
       }
@@ -356,8 +356,8 @@
       },
       "DubUrl.QueryModel": {
         "type": "Transitive",
-        "resolved": "0.1.0",
-        "contentHash": "T37h0z6b3L9m/jiv1mdco+y+eOCJcUhzIQTEUW/UEpYqaERR4Dg0YQxFyRgWZ5IKkW3wfbG5K16otVCezXCLQg=="
+        "resolved": "0.2.0",
+        "contentHash": "u2D0bVJx7ovcj14Qhat2Laf7Z7k7gTHHVoCH0iaeiLDM82eSBmLpcrXB5BsMmof5pLIhCr1KZOJ7RLqF8cTU3w=="
       },
       "Expressif.Core": {
         "type": "Transitive",
@@ -452,7 +452,7 @@
       "expressif.sql": {
         "type": "Project",
         "dependencies": {
-          "DubUrl.QueryModel": "[0.1.0, )",
+          "DubUrl.QueryModel": "[0.2.0, )",
           "Expressif.Core": "[3.1.1, )"
         }
       }

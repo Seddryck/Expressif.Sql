@@ -28,6 +28,11 @@ jobs:
             8.0.x
             9.0.x
             10.0.x
+      - if: github.event_name == 'pull_request' && github.head_ref == 'feat/portable-expressions'
+        uses: Seddryck/DubUrl.QueryModel/.github/actions/prepare-query-model@2376e0fd2014632f0c8b24a8797d10f3e210112e
+      - if: github.event_name == 'pull_request' && github.head_ref == 'feat/portable-expressions'
+        shell: pwsh
+        run: ./build/Use-QueryModelCandidate.ps1
       - name: Restore, build and test each framework
         shell: pwsh
         run: ./build/Test.ps1
@@ -52,6 +57,11 @@ jobs:
             8.0.x
             9.0.x
             10.0.x
+      - if: github.event_name == 'pull_request' && github.head_ref == 'feat/portable-expressions'
+        uses: Seddryck/DubUrl.QueryModel/.github/actions/prepare-query-model@2376e0fd2014632f0c8b24a8797d10f3e210112e
+      - if: github.event_name == 'pull_request' && github.head_ref == 'feat/portable-expressions'
+        shell: pwsh
+        run: ./build/Use-QueryModelCandidate.ps1
       - name: Require a matching release tag on main
         if: github.ref_type == 'tag'
         run: |
