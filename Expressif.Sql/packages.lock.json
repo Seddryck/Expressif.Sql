@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "DubUrl.QueryModel": {
+        "type": "Direct",
+        "requested": "[0.1.0, )",
+        "resolved": "0.1.0",
+        "contentHash": "T37h0z6b3L9m/jiv1mdco+y+eOCJcUhzIQTEUW/UEpYqaERR4Dg0YQxFyRgWZ5IKkW3wfbG5K16otVCezXCLQg=="
+      },
+      "Expressif.Core": {
+        "type": "Direct",
+        "requested": "[3.1.1, )",
+        "resolved": "3.1.1",
+        "contentHash": "H1/tOA0WF8hAnM76RGXqsbPdcfgs68+Wq0v1Kx+hL3EQwDbQD6EgkOPH77ywjcOiWhntt5rsLvSRxnaTaJiz+Q==",
+        "dependencies": {
+          "Expressif.Syntax": "1.0.0"
+        }
+      },
+      "Expressif.Syntax": {
+        "type": "Transitive",
+        "resolved": "1.0.0",
+        "contentHash": "pCeBzmtQord5088tKRiZ982b59WwAJmzIQrJ8TXDhqCHfy395nXeY6v+sW3FTHnB7hbz+WR8HNBp8X2Lq/c9xA==",
+        "dependencies": {
+          "TreeSitter.DotNet": "1.3.0"
+        }
+      },
+      "TreeSitter.DotNet": {
+        "type": "Transitive",
+        "resolved": "1.3.0",
+        "contentHash": "VFl5j5UguKI3BvdQ/bbHDrDP1FG7lkEjv9LZCQ01bPe4NuAiXQVnEfuFRWdJ8TA9NmY/D7qqGkj8CuD3ptiDDw=="
+      }
+    },
+    "net8.0": {
+      "DubUrl.QueryModel": {
+        "type": "Direct",
+        "requested": "[0.1.0, )",
+        "resolved": "0.1.0",
+        "contentHash": "T37h0z6b3L9m/jiv1mdco+y+eOCJcUhzIQTEUW/UEpYqaERR4Dg0YQxFyRgWZ5IKkW3wfbG5K16otVCezXCLQg=="
+      },
+      "Expressif.Core": {
+        "type": "Direct",
+        "requested": "[3.1.1, )",
+        "resolved": "3.1.1",
+        "contentHash": "H1/tOA0WF8hAnM76RGXqsbPdcfgs68+Wq0v1Kx+hL3EQwDbQD6EgkOPH77ywjcOiWhntt5rsLvSRxnaTaJiz+Q==",
+        "dependencies": {
+          "Expressif.Syntax": "1.0.0"
+        }
+      },
+      "Expressif.Syntax": {
+        "type": "Transitive",
+        "resolved": "1.0.0",
+        "contentHash": "pCeBzmtQord5088tKRiZ982b59WwAJmzIQrJ8TXDhqCHfy395nXeY6v+sW3FTHnB7hbz+WR8HNBp8X2Lq/c9xA==",
+        "dependencies": {
+          "TreeSitter.DotNet": "1.3.0"
+        }
+      },
+      "TreeSitter.DotNet": {
+        "type": "Transitive",
+        "resolved": "1.3.0",
+        "contentHash": "VFl5j5UguKI3BvdQ/bbHDrDP1FG7lkEjv9LZCQ01bPe4NuAiXQVnEfuFRWdJ8TA9NmY/D7qqGkj8CuD3ptiDDw=="
+      }
+    },
+    "net9.0": {
+      "DubUrl.QueryModel": {
+        "type": "Direct",
+        "requested": "[0.1.0, )",
+        "resolved": "0.1.0",
+        "contentHash": "T37h0z6b3L9m/jiv1mdco+y+eOCJcUhzIQTEUW/UEpYqaERR4Dg0YQxFyRgWZ5IKkW3wfbG5K16otVCezXCLQg=="
+      },
+      "Expressif.Core": {
+        "type": "Direct",
+        "requested": "[3.1.1, )",
+        "resolved": "3.1.1",
+        "contentHash": "H1/tOA0WF8hAnM76RGXqsbPdcfgs68+Wq0v1Kx+hL3EQwDbQD6EgkOPH77ywjcOiWhntt5rsLvSRxnaTaJiz+Q==",
+        "dependencies": {
+          "Expressif.Syntax": "1.0.0"
+        }
+      },
+      "Expressif.Syntax": {
+        "type": "Transitive",
+        "resolved": "1.0.0",
+        "contentHash": "pCeBzmtQord5088tKRiZ982b59WwAJmzIQrJ8TXDhqCHfy395nXeY6v+sW3FTHnB7hbz+WR8HNBp8X2Lq/c9xA==",
+        "dependencies": {
+          "TreeSitter.DotNet": "1.3.0"
+        }
+      },
+      "TreeSitter.DotNet": {
+        "type": "Transitive",
+        "resolved": "1.3.0",
+        "contentHash": "VFl5j5UguKI3BvdQ/bbHDrDP1FG7lkEjv9LZCQ01bPe4NuAiXQVnEfuFRWdJ8TA9NmY/D7qqGkj8CuD3ptiDDw=="
+      }
+    }
+  }
+}
