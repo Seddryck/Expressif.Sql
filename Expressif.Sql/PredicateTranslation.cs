@@ -8,11 +8,10 @@ namespace Expressif.Sql;
 /// </summary>
 public sealed class PredicateTranslation
 {
-    internal PredicateTranslation(Predicate predicate, Parameter parameter, decimal threshold)
+    internal PredicateTranslation(Predicate predicate, IReadOnlyDictionary<string, object?> bindings)
     {
         Predicate = predicate;
-        Bindings = new Dictionary<string, object?> { [parameter.Name] = threshold }
-            .ToFrozenDictionary(StringComparer.Ordinal);
+        Bindings = bindings.ToFrozenDictionary(StringComparer.Ordinal);
     }
 
     /// <summary>

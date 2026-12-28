@@ -65,17 +65,17 @@ public class PredicateTranslatorTest
             var row = new Dictionary<string, object?> { ["amount"] = amounts[i] };
             var evaluated = expression.Evaluate(row);
             Assert.That(evaluated, Is.EqualTo(expected[i]), $"Expressif on row {i}");
-            Assert.That(Evaluate(translated.Predicate, row, translated.Bindings), Is.EqualTo(evaluated), $"QueryModel on row {i}");
+            Assert.That(new ModelEvaluator(row, translated.Bindings).Evaluate(translated.Predicate), Is.EqualTo(evaluated), $"QueryModel on row {i}");
         }
     }
 
     [TestCase(".unknown | greater-than(100)", "decimal", "Unknown field")]
     [TestCase(Source, "text", "coercion")]
-    [TestCase(".amount | less-than(100)", "decimal", "operator")]
+    [TestCase(".amount | is-positive", "decimal", "operator")]
     [TestCase(".amount | length | greater-than(100)", "decimal", "operator")]
-    [TestCase(".amount | greater-than(.amount)", "decimal", "operand")]
-    [TestCase(".amount", "decimal", "numeric predicate")]
-    [TestCase(Source + " | is-true", "decimal", "negation")]
+    [TestCase(".amount | greater-than(.amount | add(1))", "decimal", "operand")]
+    [TestCase(".amount", "decimal", "followed by a predicate")]
+
     public void Translate_UnsupportedPlans_ReportTheReason(string text, string type, string reason)
         => Assert.That(() => Translate(text, Schema("amount", type)),
             Throws.TypeOf<NotSupportedException>().With.Message.Contains(reason));
@@ -133,15 +133,4 @@ public class PredicateTranslatorTest
 
     private static PredicateTranslation Translate(string text, RecordLogicalSchema schema)
         => PredicateTranslator.Translate(Analyze(text, schema), schema);
-
-    // Evaluate only the supported nodes. A comparison can yield unknown until IsTrue consumes it.
-    private static bool? Evaluate(Predicate predicate, IReadOnlyDictionary<string, object?> row, IReadOnlyDictionary<string, object?> bindings)
-        => predicate switch
-        {
-            Not not => !Evaluate(not.Operand, row, bindings),
-            IsTrue truth => Evaluate(truth.Operand, row, bindings) is true,
-            Comparison { Left: Column column, Operator: ComparisonOperator.GreaterThan, Right: Parameter parameter }
-                => row[column.Name] is decimal amount ? amount > (decimal)bindings[parameter.Name]! : null,
-            _ => throw new AssertionException($"Unexpected predicate {predicate}."),
-        };
 }

@@ -4,9 +4,9 @@
     "net10.0": {
       "DubUrl.QueryModel": {
         "type": "Direct",
-        "requested": "[0.1.0, )",
-        "resolved": "0.1.0",
-        "contentHash": "T37h0z6b3L9m/jiv1mdco+y+eOCJcUhzIQTEUW/UEpYqaERR4Dg0YQxFyRgWZ5IKkW3wfbG5K16otVCezXCLQg=="
+        "requested": "[0.2.0, )",
+        "resolved": "0.2.0",
+        "contentHash": "9wl/zdXCby37AvW+8gWXh+tciaMBAF07ojmADa2E2uORsLhK6xVhwmfgwFie5+YM000TKOggPkROWPvVSyzbfw=="
       },
       "Expressif.Core": {
         "type": "Direct",
@@ -34,9 +34,9 @@
     "net8.0": {
       "DubUrl.QueryModel": {
         "type": "Direct",
-        "requested": "[0.1.0, )",
-        "resolved": "0.1.0",
-        "contentHash": "T37h0z6b3L9m/jiv1mdco+y+eOCJcUhzIQTEUW/UEpYqaERR4Dg0YQxFyRgWZ5IKkW3wfbG5K16otVCezXCLQg=="
+        "requested": "[0.2.0, )",
+        "resolved": "0.2.0",
+        "contentHash": "9wl/zdXCby37AvW+8gWXh+tciaMBAF07ojmADa2E2uORsLhK6xVhwmfgwFie5+YM000TKOggPkROWPvVSyzbfw=="
       },
       "Expressif.Core": {
         "type": "Direct",
@@ -64,9 +64,9 @@
     "net9.0": {
       "DubUrl.QueryModel": {
         "type": "Direct",
-        "requested": "[0.1.0, )",
-        "resolved": "0.1.0",
-        "contentHash": "T37h0z6b3L9m/jiv1mdco+y+eOCJcUhzIQTEUW/UEpYqaERR4Dg0YQxFyRgWZ5IKkW3wfbG5K16otVCezXCLQg=="
+        "requested": "[0.2.0, )",
+        "resolved": "0.2.0",
+        "contentHash": "9wl/zdXCby37AvW+8gWXh+tciaMBAF07ojmADa2E2uORsLhK6xVhwmfgwFie5+YM000TKOggPkROWPvVSyzbfw=="
       },
       "Expressif.Core": {
         "type": "Direct",

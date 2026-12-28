@@ -18,7 +18,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Expressif.Core" Version="$(ExpressifVersion)" />
-    <PackageReference Include="DubUrl.QueryModel" Version="0.1.0" />
+    <PackageReference Include="DubUrl.QueryModel" Version="0.2.0" />
   </ItemGroup>
   <ItemGroup>
     <None Include="../README.md" Pack="true" PackagePath="/" />
