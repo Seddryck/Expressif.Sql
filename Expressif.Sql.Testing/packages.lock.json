@@ -53,7 +53,7 @@
       "DubUrl.QueryModel": {
         "type": "Transitive",
         "resolved": "0.2.0",
-        "contentHash": "u2D0bVJx7ovcj14Qhat2Laf7Z7k7gTHHVoCH0iaeiLDM82eSBmLpcrXB5BsMmof5pLIhCr1KZOJ7RLqF8cTU3w=="
+        "contentHash": "9wl/zdXCby37AvW+8gWXh+tciaMBAF07ojmADa2E2uORsLhK6xVhwmfgwFie5+YM000TKOggPkROWPvVSyzbfw=="
       },
       "Expressif.Core": {
         "type": "Transitive",
@@ -205,7 +205,7 @@
       "DubUrl.QueryModel": {
         "type": "Transitive",
         "resolved": "0.2.0",
-        "contentHash": "u2D0bVJx7ovcj14Qhat2Laf7Z7k7gTHHVoCH0iaeiLDM82eSBmLpcrXB5BsMmof5pLIhCr1KZOJ7RLqF8cTU3w=="
+        "contentHash": "9wl/zdXCby37AvW+8gWXh+tciaMBAF07ojmADa2E2uORsLhK6xVhwmfgwFie5+YM000TKOggPkROWPvVSyzbfw=="
       },
       "Expressif.Core": {
         "type": "Transitive",
@@ -357,7 +357,7 @@
       "DubUrl.QueryModel": {
         "type": "Transitive",
         "resolved": "0.2.0",
-        "contentHash": "u2D0bVJx7ovcj14Qhat2Laf7Z7k7gTHHVoCH0iaeiLDM82eSBmLpcrXB5BsMmof5pLIhCr1KZOJ7RLqF8cTU3w=="
+        "contentHash": "9wl/zdXCby37AvW+8gWXh+tciaMBAF07ojmADa2E2uORsLhK6xVhwmfgwFie5+YM000TKOggPkROWPvVSyzbfw=="
       },
       "Expressif.Core": {
         "type": "Transitive",

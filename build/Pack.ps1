@@ -62,22 +62,7 @@ Console.WriteLine($"Verified installed package on .NET {Environment.Version}");
 </Project>
 "@ | Set-Content "$consumer/Consumer.csproj"
     $cache = Join-Path (Resolve-Path artifacts) "packages-$((Get-FileHash $package).Hash.Substring(0, 12))"
-    $config = 'build/Consumer.NuGet.Config'
-    if ($env:QUERY_MODEL_FEED) {
-        # Keep the consumer cache isolated and map only the model to the pinned feed.
-        [xml] $settings = Get-Content $config -Raw
-        $candidate = $settings.CreateElement('add')
-        $candidate.SetAttribute('key', 'query-model')
-        $candidate.SetAttribute('value', $env:QUERY_MODEL_FEED)
-        [void] $settings.configuration.packageSources.AppendChild($candidate)
-        $mapping = $settings.CreateElement('packageSource')
-        $mapping.SetAttribute('key', 'query-model')
-        $mapping.InnerXml = '<package pattern="DubUrl.QueryModel" />'
-        [void] $settings.configuration.packageSourceMapping.AppendChild($mapping)
-        $config = 'artifacts/Consumer.Candidate.Config'
-        $settings.Save((Join-Path $PWD $config))
-    }
-    dotnet restore "$consumer/Consumer.csproj" --configfile $config --packages $cache
+    dotnet restore "$consumer/Consumer.csproj" --configfile build/Consumer.NuGet.Config --packages $cache
     $installed = Join-Path $cache "expressif.sql/$version/expressif.sql.$version.nupkg"
     if ((Get-FileHash $package).Hash -ne (Get-FileHash $installed).Hash) { throw 'Consumer used a different package' }
     foreach ($framework in $frameworks) {
